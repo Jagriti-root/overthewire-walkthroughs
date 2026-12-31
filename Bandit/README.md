@@ -24,5 +24,9 @@
 | [0 → 1](Walkthroughs/level-00-to-01.md) | `ls`, `cat` | ✅ |
 | [1 → 2](Walkthroughs/level-01-to-02.md) | Dash filenames, `./` | ✅ |
 | [2 → 3](Walkthroughs/level-02-to-03.md) | Spaces, quoting | ✅ |
+| [3 → 4](Walkthroughs/level-03-to-04.md) | Hidden files | ✅ |
+| [4 → 5](Walkthroughs/level-04-to-05.md) | `file`, wildcards | ✅ |
+| [5 → 6](Walkthroughs/level-05-to-06.md) | `find` by size and permission | ✅ |
+| [6 → 7](Walkthroughs/level-06-to-07.md) | `find` by owner, `2>/dev/null` | ✅ |
 
 [← Back to all wargames](../README.md)
