@@ -30,5 +30,7 @@
 | [6 → 7](Walkthroughs/level-06-to-07.md) | `find` by owner, `2>/dev/null` | ✅ |
 | [7 → 8](Walkthroughs/level-07-to-08.md) | `grep` | ✅ |
 | [8 → 9](Walkthroughs/level-08-to-09.md) | `sort`, `uniq`, pipes | ✅ |
+| [9 → 10](Walkthroughs/level-09-to-10.md) | `strings` | ✅ |
+| [10 → 11](Walkthroughs/level-10-to-11.md) | `base64` | ✅ |
 
 [← Back to all wargames](../README.md)

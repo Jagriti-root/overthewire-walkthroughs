@@ -45,4 +45,4 @@ Write a file with some repeated words and compare `uniq -u` with `sort file | un
 - Pipes join small tools into one bigger one.
 - `>` overwrites, `>>` appends.
 
-[← Previous](level-07-to-08.md) | [Levels](../README.md)
+[← Previous](level-07-to-08.md) | [Levels](../README.md) | [Next →](level-09-to-10.md)
