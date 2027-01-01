@@ -28,4 +28,4 @@ There was a lot of output because I did not have permission to enter many direct
 - `find /` searches everywhere.
 - Hiding errors makes the real result easy to see.
 
-[← Previous](level-05-to-06.md) | [Levels](../README.md)
+[← Previous](level-05-to-06.md) | [Levels](../README.md) | [Next →](level-07-to-08.md)

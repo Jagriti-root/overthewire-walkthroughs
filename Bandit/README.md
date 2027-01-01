@@ -28,5 +28,7 @@
 | [4 → 5](Walkthroughs/level-04-to-05.md) | `file`, wildcards | ✅ |
 | [5 → 6](Walkthroughs/level-05-to-06.md) | `find` by size and permission | ✅ |
 | [6 → 7](Walkthroughs/level-06-to-07.md) | `find` by owner, `2>/dev/null` | ✅ |
+| [7 → 8](Walkthroughs/level-07-to-08.md) | `grep` | ✅ |
+| [8 → 9](Walkthroughs/level-08-to-09.md) | `sort`, `uniq`, pipes | ✅ |
 
 [← Back to all wargames](../README.md)
