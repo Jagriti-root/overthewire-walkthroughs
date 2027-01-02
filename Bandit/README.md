@@ -32,5 +32,7 @@
 | [8 → 9](Walkthroughs/level-08-to-09.md) | `sort`, `uniq`, pipes | ✅ |
 | [9 → 10](Walkthroughs/level-09-to-10.md) | `strings` | ✅ |
 | [10 → 11](Walkthroughs/level-10-to-11.md) | `base64` | ✅ |
+| [11 → 12](Walkthroughs/level-11-to-12.md) | ROT13, `tr` | ✅ |
+| [12 → 13](Walkthroughs/level-12-to-13.md) | `xxd`, compression, `tar` | ✅ |
 
 [← Back to all wargames](../README.md)

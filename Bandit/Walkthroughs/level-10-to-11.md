@@ -34,4 +34,4 @@ echo "aGVsbG8K" | base64 -d
 - Base64 hides nothing.
 - Learn to recognise it; it often ends with `=`.
 
-[← Previous](level-09-to-10.md) | [Levels](../README.md)
+[← Previous](level-09-to-10.md) | [Levels](../README.md) | [Next →](level-11-to-12.md)
